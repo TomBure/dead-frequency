@@ -1,5 +1,11 @@
 # Release history
 
+## v0.9.2 · Watch your blind spot
+
+In Passenger and Classic, the wagon can feint, pull alongside for a side ram or overtake and brake across your line. It considers your speed, lane, steering and nearby traffic. Slow down too early and a side attack can turn into a cut-in.
+
+The horn and engine follow the wagon in stereo. Brake hard when it draws level. If it cuts in, brake or steer around it. The rear charge now requires **70 km/h for 1.2 seconds**. Drivers starting slowly get extra time to accelerate. Hardcore is unchanged.
+
 ## v0.9.1 · The wagon strikes
 
 The wagon can now end your run in Passenger and Classic. At 6 m, cruise cuts out and a double horn warns of a ram. Hold at least 60 km/h for 1.2 seconds without skidding to escape. Hits during the countdown cost time. Stay stopped on an open road and the wagon gains ground.

@@ -6,17 +6,19 @@
 
 A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through a storm, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.1/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.1/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v0.9.1/Pursuit.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v0.9.1/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Pursuit.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/SHA256SUMS.txt)
 
 ## Don’t let him catch you
 
 In Passenger and Classic, the black wagon starts 24 metres behind. Every scrape matters. A stall on an open road costs distance too. Drive 500 clean metres to get 3 metres back. Check the mirrors or press **T** for a rear-view strip.
 
-At 6 metres, the wagon sounds its horn and starts a charge. Hold **W** and stay at or above **60 km/h for 1.2 seconds** without skidding. Escape and the gap opens to 13 m. Miss the countdown and the wagon rams you off the road. Press **Enter** after the crash to retry your last checkpoint.
+Watch your blind spots. The wagon checks for traffic and can pull out on either side. It sometimes feints. If the horn sounds beside you, release **W** and hold **S** to drop behind before it hits your door. If it gets ahead and cuts in, brake or steer around it. The red lights flare just before the gap disappears.
 
-![The incoming ram warning on the North Road](media/ram.png)
+At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W** and stay at or above **70 km/h for 1.2 seconds** without skidding. Escape and the gap opens to 13 m. Miss the countdown and the wagon rams you off the road. Press **Enter** after the crash to retry your last checkpoint.
 
-## Play v0.9.1
+![The wagon draws level for a side ram](media/ambush.png)
+
+## Play v0.9.2
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.
