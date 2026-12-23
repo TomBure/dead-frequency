@@ -74,3 +74,8 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--fog);font-siz
  .lead{text-shadow:0 1px 5px #000}
  h1{margin-bottom:36vw}
 }
+.pursuit{display:grid;grid-template-columns:1.28fr 1fr;gap:4%;align-items:center;margin-bottom:44px}
+.pursuit img{width:100%;display:block}
+.pursuit h3{margin:12px 0;font-size:clamp(26px,2.4vw,36px);line-height:1.15;letter-spacing:-.04em}
+.pursuit p:last-child{margin:0}
+@media(max-width:900px){.pursuit{grid-template-columns:1fr;gap:22px}}
