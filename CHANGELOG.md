@@ -1,8 +1,14 @@
 # Release history
 
+## v0.9.1 · The wagon strikes
+
+The wagon can now end your run in Passenger and Classic. At 6 m, cruise cuts out and a double horn warns of a ram. Hold at least 60 km/h for 1.2 seconds without skidding to escape. Hits during the countdown cost time. Stay stopped on an open road and the wagon gains ground.
+
+A rear strike smashes the glass and sends you into the roadside. Press Enter to retry your checkpoint after the crash. Mandatory service and radio stops interrupt the charge. Hardcore is unchanged.
+
 ## v0.9.0 · Pursuit
 
-A black wagon follows you through Passenger and Classic. The gap starts at 24 m. Hits and sustained slides let it gain ground. Drive 500 m cleanly to win back 3 m. The car always holds back at least 3.5 m. In Passenger mode, answer the headlight signal with Y to protect your lead. Hardcore keeps its original chase attack.
+A black wagon follows you through Passenger and Classic. The gap starts at 24 m. Hits and sustained slides let it gain ground. Drive 500 m cleanly to win back 3 m. In this version the car held back at 3.5 m. In Passenger mode, answer the headlight signal with Y to protect your lead. Hardcore keeps its original chase attack.
 
 The exterior view now includes a rear camera. The cockpit mirrors, rear view and engine sound track the wagon. Checkpoints remember the gap. Older saves start at 24 m.
 
