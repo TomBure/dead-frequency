@@ -1,5 +1,13 @@
 # Release history
 
+## v1.0.0 · North Road
+
+The sedan and wagon now use original Blender bodies, wheels, glass and detachable panels. A severe side hit can pull off a front door. The cockpit has a stitched steering wheel, contoured seats, an instrument hood and weathered materials.
+
+The passenger has a sculpted face, animated jaw and eyelids, wet hair and articulated hands. New trucks, bikes, deer, boar, fuel stations, trees and apartment blocks line the road. Distant traffic switches to lighter geometry.
+
+Earlier checkpoints, all three modes, the 70 km/h escape and the three endings carry over.
+
 ## v0.9.2 · Watch your blind spot
 
 In Passenger and Classic, the wagon can feint, pull alongside for a side ram or overtake and brake across your line. It considers your speed, lane, steering and nearby traffic. Slow down too early and a side attack can turn into a cut-in.

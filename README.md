@@ -1,4 +1,4 @@
-# Dead Frequency · Pursuit
+# Dead Frequency · North Road
 
 **Dispatch says you’re driving alone. Someone just buckled up in the back.**
 
@@ -6,7 +6,13 @@
 
 A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through a storm, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/Pursuit.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v0.9.2/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/SHA256SUMS.txt)
+
+## Inside the Volna
+
+Version 1.0.0 brings original Blender models to the sedan, its cockpit, the passenger and the black wagon. The road has new trucks, motorcycles, wildlife, apartments and fuel stations. Press **J** to switch on the cabin light. **G** cycles graphics presets.
+
+![A view of the Volna cockpit](media/cockpit.png)
 
 ## Don’t let him catch you
 
@@ -18,7 +24,7 @@ At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W*
 
 ![The wagon draws level for a side ram](media/ambush.png)
 
-## Play v0.9.2
+## Play v1.0.0
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.
@@ -30,7 +36,7 @@ Both builds are previews without distribution certificates. The operating system
 | Passenger | Hardcore | Classic |
 | --- | --- | --- |
 | The first 30 seconds are quiet. Survive what comes next with automatic checkpoints. | Shorter reaction times. One life. No saves. | Keep the pursuit and skip the passenger attacks. |
-| ![The passenger reaches for the steering wheel](media/passenger.png) | ![A fallen limb on the road](media/roadside.png) | ![A view through the rain](media/rain.png) |
+| ![The passenger reaches for the steering wheel](media/passenger.png) | ![A roadside fuel station](media/roadside.png) | ![A view through the rain](media/rain.png) |
 
 Select a mode with **A / D**. Press **Enter** to start or **L** to load a checkpoint.
 
