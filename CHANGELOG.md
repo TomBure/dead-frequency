@@ -1,5 +1,11 @@
 # Release history
 
+## v1.0.1 · The Passenger
+
+The passenger now has a new 3D head, textured skin and stubble, wet hair and separate eye surfaces. His eyelids, brow and mouth move as he watches you. The mirror framing and the way he leans forward have changed to keep his face in view.
+
+The face uses an original AI-generated texture of a fictional adult. Expressions are animated in the game. Existing saves, driving physics and encounter rules carry over.
+
 ## v1.0.0 · North Road
 
 The sedan and wagon now use original Blender bodies, wheels, glass and detachable panels. A severe side hit can pull off a front door. The cockpit has a stitched steering wheel, contoured seats, an instrument hood and weathered materials.

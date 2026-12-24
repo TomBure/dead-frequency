@@ -6,7 +6,13 @@
 
 A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through a storm, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.0/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/SHA256SUMS.txt)
+
+## The passenger
+
+When you hear the buckle click, check the mirror. Hold **B** to turn around. In v1.0.1, the passenger tracks your gaze with bloodshot eyes. He blinks, furrows his brow and sometimes gives you half a smile. His mouth moves with the whispers.
+
+![The passenger in the rear-view mirror](media/mirror.png)
 
 ## Inside the Volna
 
@@ -24,7 +30,7 @@ At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W*
 
 ![The wagon draws level for a side ram](media/ambush.png)
 
-## Play v1.0.0
+## Play v1.0.1
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.
@@ -36,7 +42,7 @@ Both builds are previews without distribution certificates. The operating system
 | Passenger | Hardcore | Classic |
 | --- | --- | --- |
 | The first 30 seconds are quiet. Survive what comes next with automatic checkpoints. | Shorter reaction times. One life. No saves. | Keep the pursuit and skip the passenger attacks. |
-| ![The passenger reaches for the steering wheel](media/passenger.png) | ![A roadside fuel station](media/roadside.png) | ![A view through the rain](media/rain.png) |
+| ![The passenger staring at you between the seats](media/passenger.png) | ![A roadside fuel station](media/roadside.png) | ![A view through the rain](media/rain.png) |
 
 Select a mode with **A / D**. Press **Enter** to start or **L** to load a checkpoint.
 
