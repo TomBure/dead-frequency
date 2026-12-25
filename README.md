@@ -6,9 +6,19 @@
 
 A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through four seasons, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.2.0/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.2.0/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.2.0/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.2.0/SHA256SUMS.txt)
 
-## v1.1.0 · Four Seasons on the North Road
+## v1.2.0 · Beyond North Pines
+
+The road out of North Pines runs through stands of spruce and red pine. Above the valley at Slate Pass, you can see the snowline move down the ridges as winter sets in. Look for porch lights, timber cottages and mailboxes around Saint Ilya and on the outskirts of Vesna.
+
+Two new Blender tree models share geometry across the forest. Mirrors and distant views use simpler trees. Dry roads skip the wet reflection pass.
+
+If the game stays below 45 FPS for two seconds, it temporarily reduces internal resolution. It restores detail gradually as performance recovers. Press **F3** to see frame rate and any active scaling, or **G** to change graphics presets.
+
+![Lights in the cottages of Saint Ilya](media/village.png)
+
+## Four seasons on the North Road
 
 The first snow falls before dawn. Five minutes into your drive the sun rises. Five minutes later it sets. The wagon is still there.
 
@@ -49,7 +59,7 @@ At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W*
 
 ![The wagon draws level for a side ram](media/ambush.png)
 
-## Play v1.1.0
+## Play v1.2.0
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.

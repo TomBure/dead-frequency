@@ -1,5 +1,13 @@
 # Release history
 
+## v1.2.0 · Beyond North Pines
+
+The road out of North Pines runs through stands of spruce and red pine. Above the valley at Slate Pass, you can see the snowline move down the ridges as winter sets in. Look for porch lights, timber cottages and mailboxes around Saint Ilya and on the outskirts of Vesna.
+
+Two new Blender tree models share geometry across the forest. Mirrors and distant views use simpler trees. Dry roads skip the wet reflection pass.
+
+If the game stays below 45 FPS for two seconds, it temporarily reduces internal resolution. It restores detail gradually as performance recovers. Press **F3** to see frame rate and any active scaling, or **G** to change graphics presets.
+
 ## v1.1.0 · Four Seasons on the North Road
 
 The first snow falls before dawn. Five minutes into your drive the sun rises. Five minutes later it sets. The wagon is still there.
