@@ -1,5 +1,15 @@
 # Release history
 
+## v1.0.2 · Stay Behind the Wheel
+
+The driver stays in the car. All eleven maintenance stops, the fallen tree and breakdown tasks are gone. The wagon can keep chasing through those sections. Press **R** while stopped to repair the car from the driver’s seat.
+
+The road figure, its cabin appearance and the passenger’s double have been removed. The regular passenger still arrives in Passenger and Hardcore. Classic keeps the pursuit and leaves the passenger seat empty.
+
+The driver wears stitched gloves and a working wristwatch. Both characters have new jackets, sleeves, trousers and boots. The passenger’s hands have textured skin, fingernails and articulated fingers.
+
+Earlier saves, the four radio checkpoints and the three endings carry over.
+
 ## v1.0.1 · The Passenger
 
 The passenger now has a new 3D head, textured skin and stubble, wet hair and separate eye surfaces. His eyelids, brow and mouth move as he watches you. The mirror framing and the way he leans forward have changed to keep his face in view.

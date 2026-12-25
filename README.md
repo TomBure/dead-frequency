@@ -6,17 +6,23 @@
 
 A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through a storm, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.1/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/SHA256SUMS.txt)
+
+## Stay behind the wheel
+
+Drive past the old breakdown sites. The fallen trees, maintenance stops, on-foot tasks and figure in the road are gone. The four radio checkpoints and all three endings remain. Press **R** while stopped to repair the car.
+
+Both characters have new bodies, hands and clothing. Watch the driver’s gloved fingers reach for the radio and the passenger’s fingers curl as he reaches for the wheel.
 
 ## The passenger
 
-When you hear the buckle click, check the mirror. Hold **B** to turn around. In v1.0.1, the passenger tracks your gaze with bloodshot eyes. He blinks, furrows his brow and sometimes gives you half a smile. His mouth moves with the whispers.
+When you hear the buckle click, check the mirror. Hold **B** to turn around. The passenger tracks your gaze with bloodshot eyes. He blinks, furrows his brow and sometimes gives you half a smile. His mouth moves with the whispers.
 
 ![The passenger in the rear-view mirror](media/mirror.png)
 
 ## Inside the Volna
 
-Version 1.0.0 brings original Blender models to the sedan, its cockpit, the passenger and the black wagon. The road has new trucks, motorcycles, wildlife, apartments and fuel stations. Press **J** to switch on the cabin light. **G** cycles graphics presets.
+The Volna and its cockpit, the passenger and the black wagon use original Blender models. Press **J** to switch on the cabin light. **G** cycles graphics presets.
 
 ![A view of the Volna cockpit](media/cockpit.png)
 
@@ -30,7 +36,7 @@ At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W*
 
 ![The wagon draws level for a side ram](media/ambush.png)
 
-## Play v1.0.1
+## Play v1.0.2
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.
@@ -42,7 +48,7 @@ Both builds are previews without distribution certificates. The operating system
 | Passenger | Hardcore | Classic |
 | --- | --- | --- |
 | The first 30 seconds are quiet. Survive what comes next with automatic checkpoints. | Shorter reaction times. One life. No saves. | Keep the pursuit and skip the passenger attacks. |
-| ![The passenger staring at you between the seats](media/passenger.png) | ![A roadside fuel station](media/roadside.png) | ![A view through the rain](media/rain.png) |
+| ![The passenger in the front seat](media/passenger.png) | ![A roadside fuel station](media/roadside.png) | ![A view through the rain](media/rain.png) |
 
 Select a mode with **A / D**. Press **Enter** to start or **L** to load a checkpoint.
 
@@ -53,8 +59,8 @@ Select a mode with **A / D**. Press **Enter** to start or **L** to load a checkp
 | Look behind you or shove | Hold B or press P |
 | Interact with the cockpit | Tab and click an amber ring |
 | Tune the radio and confirm at a stop | Q / E and Enter |
-| Step out when stopped | L |
-| Walk, run and use an item | WASD, Shift and hold E |
+| Recover or repair while stopped | R |
+| Confirm radio signal | Enter |
 | Pause and see controls | Esc |
 
 Headphones recommended. Contains flashing lights, sudden sounds and horror imagery.
