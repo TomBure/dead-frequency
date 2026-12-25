@@ -79,3 +79,10 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--fog);font-siz
 .pursuit h3{margin:12px 0;font-size:clamp(26px,2.4vw,36px);line-height:1.15;letter-spacing:-.04em}
 .pursuit p:last-child{margin:0}
 @media(max-width:900px){.pursuit{grid-template-columns:1fr;gap:22px}}
+.weather{font-size:clamp(20px,2vw,26px);color:var(--milk);line-height:1.42;max-width:60ch;margin:12px 0}
+.seasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;margin:32px 0 64px}
+.seasons figure{margin:0}
+.seasons img{display:block;width:100%;aspect-ratio:1.86;object-fit:cover}
+.seasons figcaption{margin-top:10px;font-weight:650;font-size:20px}
+.seasons span{font-size:16px;color:var(--fog);font-weight:400;margin-left:10px}
+@media(max-width:900px){.seasons{grid-template-columns:1fr}.seasons span{display:block;margin-left:0}}

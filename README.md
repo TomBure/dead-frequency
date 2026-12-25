@@ -4,9 +4,22 @@
 
 ![A red sedan on the rain-soaked North Road](media/town.png)
 
-A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through a storm, find the missing broadcasts and decide who gets to leave. Runs offline.
+A first-person survival horror drive for Windows and Apple silicon Macs. Drive 61.6 km through four seasons, find the missing broadcasts and decide who gets to leave. Runs offline.
 
-**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.0.2/SHA256SUMS.txt)
+**[Download for Windows x64](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/Dead-Frequency-Windows-x64.zip)** · **[Download for macOS arm64](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/Dead-Frequency-macOS-arm64.zip)** · [Gameplay clip](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/North-Road.mp4) · [SHA-256 checksums](https://github.com/TomBure/dead-frequency/releases/download/v1.1.0/SHA256SUMS.txt)
+
+## v1.1.0 · Four Seasons on the North Road
+
+The first snow falls before dawn. Five minutes into your drive the sun rises. Five minutes later it sets. The wagon is still there.
+
+All three modes now alternate five minutes of night with five minutes of daylight. Seasons change every three minutes, so the same bend can look very different the next time you see it.
+
+- **Autumn** brings copper leaves, storms and reflections on wet asphalt.
+- **Winter** brings falling snow, tyre tracks and less grip. Brake early and steer gently.
+- **Spring** brings orchard blossom, drifting petals and showers.
+- **Summer** dries the road and clears the view across the Wind Fields.
+
+Look for farm buildings, hay bales, pasture fences and a striped lighthouse at the Old Reservoir. Press **Esc** to check the season and the time until dawn or dusk. Both clocks pause with the game and resume from checkpoints.
 
 ## Stay behind the wheel
 
@@ -36,7 +49,7 @@ At 6 metres behind you, the wagon sounds its horn and starts a charge. Hold **W*
 
 ![The wagon draws level for a side ram](media/ambush.png)
 
-## Play v1.0.2
+## Play v1.1.0
 
 - **Windows** — Right-click the ZIP, choose **Extract All** and open **Dead Frequency Night.exe** inside the extracted folder. Keep the whole folder together.
 - **macOS** — Unzip and open **Dead Frequency Night.app** on an Apple silicon Mac.

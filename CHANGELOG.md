@@ -1,5 +1,18 @@
 # Release history
 
+## v1.1.0 · Four Seasons on the North Road
+
+The first snow falls before dawn. Five minutes into your drive the sun rises. Five minutes later it sets. The wagon is still there.
+
+All three modes now alternate five minutes of night with five minutes of daylight. Seasons change every three minutes, so the same bend can look very different the next time you see it.
+
+- **Autumn** brings copper leaves, storms and reflections on wet asphalt.
+- **Winter** brings falling snow, tyre tracks and less grip. Brake early and steer gently.
+- **Spring** brings orchard blossom, drifting petals and showers.
+- **Summer** dries the road and clears the view across the Wind Fields.
+
+Look for farm buildings, hay bales, pasture fences and a striped lighthouse at the Old Reservoir. Press **Esc** to check the season and the time until dawn or dusk. Both clocks pause with the game and resume from checkpoints.
+
 ## v1.0.2 · Stay Behind the Wheel
 
 The driver stays in the car. All eleven maintenance stops, the fallen tree and breakdown tasks are gone. The wagon can keep chasing through those sections. Press **R** while stopped to repair the car from the driver’s seat.
